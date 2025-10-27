@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "XZWVyzNagco=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\BIT\\Desktop\\Modbus\\ModbusProject(deviceid)\\Client\\ModbusClient1CS\\ModbusClientCS.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\BIT\\.nuget\\packages\\realtaiizor\\3.8.1.1\\realtaiizor.3.8.1.1.nupkg.sha512"
+  ],
+  "logs": []
+}

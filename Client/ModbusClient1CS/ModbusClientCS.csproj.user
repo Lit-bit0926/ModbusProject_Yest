@@ -1,0 +1,24 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Compile Update="Control_data.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Log_Data.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="MainForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Plasma_Control.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Thread_Setting.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Wafer_Control_data.cs">
+      <SubType>Form</SubType>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup />
+</Project>
